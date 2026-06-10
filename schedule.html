@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Поиск и бронирование авиабилетов АэроNova. Расписание рейсов, фильтры, FAQ по билетам.">
+  <title>Расписание и билеты — АэроNova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Расписание и билеты АэроNova",
+    "description": "Поиск и бронирование авиабилетов онлайн"
+  }
+  </script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><span class="logo__icon">✈</span> АэроNova</a>
+      <button class="nav__toggle" aria-label="Меню"><span></span><span></span><span></span></button>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="schedule.html" class="nav__link">Расписание</a>
+        <a href="destinations.html" class="nav__link">Направления</a>
+        <a href="about.html" class="nav__link">О компании</a>
+        <a href="services.html" class="nav__link">Услуги</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-hero__title animate">Расписание и билеты</h1>
+        <p class="page-hero__subtitle animate animate--delay-1">Найдите подходящий рейс и забронируйте онлайн</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <form class="search-form search-form--extended animate">
+          <div class="search-form__grid">
+            <div class="search-form__field">
+              <label for="search-from">Откуда</label>
+              <select name="from" id="search-from" data-cities>
+                <option value="">Все города</option>
+              </select>
+            </div>
+            <div class="search-form__field">
+              <label for="search-to">Куда</label>
+              <select name="to" id="search-to" data-cities>
+                <option value="">Все города</option>
+              </select>
+            </div>
+            <div class="search-form__field">
+              <label for="search-depart">Дата вылета</label>
+              <input type="date" name="depart" id="search-depart">
+            </div>
+            <div class="search-form__field">
+              <label for="search-return">Дата возвращения</label>
+              <input type="date" name="return" id="search-return">
+            </div>
+            <div class="search-form__field">
+              <label for="search-passengers">Пассажиры</label>
+              <select name="passengers" id="search-passengers">
+                <option value="1">1 пассажир</option>
+                <option value="2">2 пассажира</option>
+                <option value="3">3 пассажира</option>
+                <option value="4">4+ пассажиров</option>
+              </select>
+            </div>
+            <div class="search-form__field">
+              <label for="search-class">Класс</label>
+              <select name="class" id="search-class">
+                <option value="">Любой</option>
+                <option value="economy">Эконом</option>
+                <option value="business">Бизнес</option>
+              </select>
+            </div>
+          </div>
+          <div class="search-form__filters">
+            <label class="search-form__checkbox">
+              <input type="checkbox" name="direct"> Только прямые рейсы
+            </label>
+            <label class="search-form__checkbox">
+              <input type="checkbox" name="baggage"> С багажом
+            </label>
+            <button type="submit" class="btn btn--primary">Найти билеты</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="results">
+      <div class="container">
+        <div class="section__header animate">
+          <h2 class="section__title">Результаты поиска</h2>
+          <p class="section__subtitle">Выберите подходящий рейс</p>
+        </div>
+        <div id="flights-results" class="flights-list"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header animate">
+          <h2 class="section__title">Как купить билет онлайн</h2>
+          <p class="section__subtitle">Простая пошаговая инструкция</p>
+        </div>
+        <div class="steps">
+          <div class="step-card animate animate--delay-1">
+            <h3 class="step-card__title">Выберите рейс</h3>
+            <p class="step-card__text">Укажите маршрут, даты и количество пассажиров в форме поиска</p>
+          </div>
+          <div class="step-card animate animate--delay-2">
+            <h3 class="step-card__title">Заполните данные</h3>
+            <p class="step-card__text">Введите информацию о пассажирах согласно документам</p>
+          </div>
+          <div class="step-card animate animate--delay-2">
+            <h3 class="step-card__title">Оплатите билет</h3>
+            <p class="step-card__text">Безопасная оплата картой или через электронные кошельки</p>
+          </div>
+          <div class="step-card animate animate--delay-3">
+            <h3 class="step-card__title">Получите посадочный</h3>
+            <p class="step-card__text">Электронный билет и посадочный талон придут на email</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="section__header animate">
+          <h2 class="section__title">Часто задаваемые вопросы</h2>
+          <p class="section__subtitle">Ответы на популярные вопросы о билетах</p>
+        </div>
+        <div class="faq animate">
+          <div class="faq__item">
+            <button class="faq__question">Можно ли изменить дату вылета?</button>
+            <div class="faq__answer">
+              <div class="faq__answer-inner">Да, изменение даты возможно за 24 часа до вылета. Стоимость изменения зависит от тарифа: гибкий тариф — бесплатно, стандартный — от 2 000 ₽, эконом — от 3 500 ₽.</div>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question">Как вернуть билет?</button>
+            <div class="faq__answer">
+              <div class="faq__answer-inner">Возврат оформляется через личный кабинет или кол-центр. При возврате более чем за 24 часа до вылета удерживается сервисный сбор 10%. Менее чем за 24 часа — согласно правилам тарифа.</div>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question">Нужно ли распечатывать билет?</button>
+            <div class="faq__answer">
+              <div class="faq__answer-inner">Нет, достаточно электронного посадочного талона на смартфоне. Распечатка нужна только при регистрации на рейсы некоторых международных направлений.</div>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question">Как зарегистрироваться на рейс онлайн?</button>
+            <div class="faq__answer">
+              <div class="faq__answer-inner">Онлайн-регистрация открывается за 24 часа и закрывается за 1 час до вылета. Пройдите регистрацию на сайте или в мобильном приложении, введя номер бронирования.</div>
+            </div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__question">Можно ли лететь с животными?</button>
+            <div class="faq__answer">
+              <div class="faq__answer-inner">Да, перевозка домашних животных доступна на большинстве рейсов. Необходимо заранее оформить заявку и оплатить дополнительную услугу. Подробности — в разделе «Услуги».</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="logo"><span class="logo__icon">✈</span> АэроNova</div>
+          <p class="footer__desc">Надёжные перелёты по России и миру.</p>
+        </div>
+        <div>
+          <h4 class="footer__title">Навигация</h4>
+          <ul class="footer__links">
+            <li><a href="schedule.html">Расписание</a></li>
+            <li><a href="destinations.html">Направления</a></li>
+            <li><a href="about.html">О компании</a></li>
+            <li><a href="services.html">Услуги</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Пассажирам</h4>
+          <ul class="footer__links">
+            <li><a href="services.html#baggage">Багаж</a></li>
+            <li><a href="services.html#loyalty">Мили</a></li>
+            <li><a href="schedule.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Контакты</h4>
+          <ul class="footer__links">
+            <li><a href="tel:+78005553535">8 800 555-35-35</a></li>
+            <li><a href="mailto:info@aeronova.ru">info@aeronova.ru</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 АэроNova. Все права защищены.</span>
+        <div class="footer__social">
+          <a href="#">VK</a><a href="#">TG</a><a href="#">YT</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/booking.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

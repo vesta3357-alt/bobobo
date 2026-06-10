@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Услуги АэроNova — классы обслуживания, питание, багаж, программа лояльности и специальные услуги.">
+  <title>Услуги и сервис — АэроNova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><span class="logo__icon">✈</span> АэроNova</a>
+      <button class="nav__toggle" aria-label="Меню"><span></span><span></span><span></span></button>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="schedule.html" class="nav__link">Расписание</a>
+        <a href="destinations.html" class="nav__link">Направления</a>
+        <a href="about.html" class="nav__link">О компании</a>
+        <a href="services.html" class="nav__link">Услуги</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-hero__title animate">Услуги и сервис</h1>
+        <p class="page-hero__subtitle animate animate--delay-1">Всё для комфортного путешествия на борту АэроNova</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header animate">
+          <h2 class="section__title">Классы обслуживания</h2>
+          <p class="section__subtitle">Сравните возможности Эконом и Бизнес классов</p>
+        </div>
+        <div class="animate" style="overflow-x:auto">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Услуга</th>
+                <th>Эконом</th>
+                <th>Бизнес</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Ручная кладь</td>
+                <td>до 10 кг</td>
+                <td>до 15 кг</td>
+              </tr>
+              <tr>
+                <td>Багаж</td>
+                <td>23 кг (1 место)</td>
+                <td>32 кг (2 места)</td>
+              </tr>
+              <tr>
+                <td>Питание</td>
+                <td>Закуски и напитки</td>
+                <td>Полноценное меню</td>
+              </tr>
+              <tr>
+                <td>Регистрация</td>
+                <td>Стандартная</td>
+                <td>Отдельная стойка</td>
+              </tr>
+              <tr>
+                <td>Wi-Fi</td>
+                <td class="cross">✗ Платно</td>
+                <td class="check">✓ Бесплатно</td>
+              </tr>
+              <tr>
+                <td>Развлечения</td>
+                <td class="check">✓ Экран</td>
+                <td class="check">✓ Премиум контент</td>
+              </tr>
+              <tr>
+                <td>Кресло</td>
+                <td>Стандартное</td>
+                <td>Раскладывается 180°</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__header animate">
+          <h2 class="section__title">Питание на борту</h2>
+          <p class="section__subtitle">Примеры меню для разных классов и направлений</p>
+        </div>
+        <div class="menu-grid">
+          <div class="menu-card animate">
+            <span class="menu-card__class">Эконом — рейсы по России</span>
+            <h3 class="menu-card__title">Стандартное меню</h3>
+            <ul class="menu-card__items">
+              <li>Куриный сэндвич с овощами</li>
+              <li>Салат «Цезарь»</li>
+              <li>Йогурт и фрукты</li>
+              <li>Чай, кофе, соки</li>
+            </ul>
+          </div>
+          <div class="menu-card animate animate--delay-1">
+            <span class="menu-card__class">Бизнес — международные рейсы</span>
+            <h3 class="menu-card__title">Премиальное меню</h3>
+            <ul class="menu-card__items">
+              <li>Стейк из говядины с трюфельным соусом</li>
+              <li>Лобстер-ролл</li>
+              <li>Ассорти сыров и фруктов</li>
+              <li>Вина и шампанское</li>
+            </ul>
+          </div>
+        </div>
+        <p class="animate" style="text-align:center;margin-top:32px;color:var(--color-text-muted)">
+          Специальное питание (вегетарианское, халяль, безглютеновое, детское) можно заказать при бронировании или не позднее чем за 24 часа до вылета.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="baggage">
+      <div class="container">
+        <div class="section__header animate">
+          <h2 class="section__title">Багаж и ручная кладь</h2>
+          <p class="section__subtitle">Правила провоза и калькулятор дополнительного багажа</p>
+        </div>
+        <div class="baggage-section">
+          <div class="baggage-rules animate">
+            <div class="rule-card">
+              <div class="rule-card__icon">🎒</div>
+              <h3 class="rule-card__title">Ручная кладь</h3>
+              <p class="rule-card__text">1 место до 10 кг (55×40×23 см). Эконом — бесплатно. Бизнес — до 15 кг.</p>
+            </div>
+            <div class="rule-card">
+              <div class="rule-card__icon">🧳</div>
+              <h3 class="rule-card__title">Зарегистрированный багаж</h3>
+              <p class="rule-card__text">Эконом — 1×23 кг включено. Бизнес — 2×32 кг. Габариты одного места — до 158 см (сумма трёх измерений).</p>
+            </div>
+          </div>
+          <div class="baggage-calc animate animate--delay-1">
+            <h3 style="margin-bottom:20px;color:var(--color-primary)">Калькулятор багажа</h3>
+            <form id="baggage-calc">
+              <div class="baggage-calc__field">
+                <label for="bag-class">Класс обслуживания</label>
+                <select id="bag-class">
+                  <option value="economy">Эконом</option>
+                  <option value="business">Бизнес</option>
+                </select>
+              </div>
+              <div class="baggage-calc__field">
+                <label for="extra-bags">Дополнительных мест багажа</label>
+                <input type="number" id="extra-bags" min="0" max="5" value="0">
+              </div>
+              <div class="baggage-calc__field">
+                <label for="extra-weight">Общий вес (кг)</label>
+                <input type="number" id="extra-weight" min="0" max="100" value="23">
+              </div>
+              <button type="submit" class="btn btn--primary" style="width:100%">Рассчитать</button>
+              <div class="baggage-calc__result">
+                <div style="font-size:0.85rem;color:var(--color-text-muted)">Стоимость доп. багажа</div>
+                <div class="baggage-calc__result-value" id="baggage-result">0 ₽</div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="loyalty">
+      <div class="container">
+        <div class="section__header animate">
+          <h2 class="section__title">Программа лояльности NovaMiles</h2>
+          <p class="section__subtitle">Накапливайте мили и получайте привилегии</p>
+        </div>
+        <p class="animate" style="text-align:center;max-width:640px;margin:0 auto 40px;color:var(--color-text-muted)">
+          За каждый перелёт вы получаете мили: 1 миля за каждые 10 ₽ тарифа. Мили можно обменять на билеты, апгрейд класса, дополнительный багаж и доступ в бизнес-залы.
+        </p>
+        <div class="loyalty-tiers">
+          <div class="tier-card animate animate--delay-1">
+            <h3 class="tier-card__name">Silver</h3>
+            <p class="tier-card__points">от 10 000 миль</p>
+            <ul class="tier-card__benefits">
+              <li>Приоритетная регистрация</li>
+              <li>+10% миль за перелёт</li>
+              <li>1 бесплатное место багажа</li>
+            </ul>
+          </div>
+          <div class="tier-card tier-card--gold animate animate--delay-2">
+            <h3 class="tier-card__name">Gold</h3>
+            <p class="tier-card__points">от 30 000 миль</p>
+            <ul class="tier-card__benefits">
+              <li>Доступ в бизнес-залы</li>
+              <li>+25% миль за перелёт</li>
+              <li>Бесплатный апгрейд (по наличию)</li>
+              <li>Приоритетная посадка</li>
+            </ul>
+          </div>
+          <div class="tier-card animate animate--delay-3">
+            <h3 class="tier-card__name">Platinum</h3>
+            <p class="tier-card__points">от 75 000 миль</p>
+            <ul class="tier-card__benefits">
+              <li>VIP-залы по всему миру</li>
+              <li>+50% миль за перелёт</li>
+              <li>Гарантированный апгрейд</li>
+              <li>Персональный менеджер</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header animate">
+          <h2 class="section__title">Специальные услуги</h2>
+          <p class="section__subtitle">Дополнительные опции для особых потребностей</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-item animate">
+            <div class="service-item__icon">👶</div>
+            <div>
+              <h3 class="service-item__title">Дети без сопровождения</h3>
+              <p class="service-item__text">Услуга для детей 5–12 лет. Сопровождение наземным персоналом от регистрации до передачи встречающему. Стоимость — 5 000 ₽ за направление.</p>
+            </div>
+          </div>
+          <div class="service-item animate animate--delay-1">
+            <div class="service-item__icon">🐾</div>
+            <div>
+              <h3 class="service-item__title">Перевозка животных</h3>
+              <p class="service-item__text">Мелкие животные в салоне (до 8 кг с контейнером) — от 3 500 ₽. Крупные животные в багажном отделении — от 5 000 ₽. Заявка за 48 часов.</p>
+            </div>
+          </div>
+          <div class="service-item animate animate--delay-2">
+            <div class="service-item__icon">🎿</div>
+            <div>
+              <h3 class="service-item__title">Спортивный инвентарь</h3>
+              <p class="service-item__text">Лыжи, сноуборд, велосипед, серфборд — перевозка по специальным тарифам. Эконом — 2 500 ₽, Бизнес — бесплатно (1 комплект).</p>
+            </div>
+          </div>
+          <div class="service-item animate animate--delay-3">
+            <div class="service-item__icon">♿</div>
+            <div>
+              <h3 class="service-item__title">Пассажиры с ограниченными возможностями</h3>
+              <p class="service-item__text">Кресла-каталки, сопровождение, места с увеличенным пространством для ног. Уведомите нас при бронировании для подготовки.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="logo"><span class="logo__icon">✈</span> АэроNova</div>
+          <p class="footer__desc">Надёжные перелёты по России и миру.</p>
+        </div>
+        <div>
+          <h4 class="footer__title">Навигация</h4>
+          <ul class="footer__links">
+            <li><a href="schedule.html">Расписание</a></li>
+            <li><a href="destinations.html">Направления</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Услуги</h4>
+          <ul class="footer__links">
+            <li><a href="#baggage">Багаж</a></li>
+            <li><a href="#loyalty">NovaMiles</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 АэроNova. Все права защищены.</span>
+        <div class="footer__social"><a href="#">VK</a><a href="#">TG</a><a href="#">YT</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

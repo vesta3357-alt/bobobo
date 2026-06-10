@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="АэроNova — надёжные рейсы по выгодным ценам. Бронируйте авиабилеты онлайн с комфортом и уверенностью.">
+  <meta name="keywords" content="авиабилеты, авиакомпания, рейсы, бронирование, АэроNova">
+  <title>АэроNova — Путешествуйте с комфортом и уверенностью</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Airline",
+    "name": "АэроNova",
+    "url": "https://your-username.github.io/aeronova/",
+    "logo": "https://your-username.github.io/aeronova/assets/logo.png",
+    "description": "Надёжная авиакомпания с современным авиапарком и выгодными тарифами",
+    "telephone": "+7-800-555-35-35",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Авиационная, 1",
+      "addressLocality": "Москва",
+      "postalCode": "125167",
+      "addressCountry": "RU"
+    },
+    "sameAs": [
+      "https://vk.com/aeronova",
+      "https://t.me/aeronova"
+    ]
+  }
+  </script>
+</head>
+<body itemscope itemtype="https://schema.org/WebPage">
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo" itemprop="publisher" itemscope itemtype="https://schema.org/Organization">
+        <span class="logo__icon">✈</span>
+        <span itemprop="name">АэроNova</span>
+      </a>
+      <button class="nav__toggle" aria-label="Меню"><span></span><span></span><span></span></button>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="schedule.html" class="nav__link">Расписание</a>
+        <a href="destinations.html" class="nav__link">Направления</a>
+        <a href="about.html" class="nav__link">О компании</a>
+        <a href="services.html" class="nav__link">Услуги</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__slideshow">
+        <div class="hero__slide active" style="background-image:url('https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=1920&q=80')"></div>
+        <div class="hero__slide" style="background-image:url('https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?w=1920&q=80')"></div>
+        <div class="hero__slide" style="background-image:url('https://images.unsplash.com/photo-1488085061387-422e29b40080?w=1920&q=80')"></div>
+      </div>
+      <div class="hero__overlay"></div>
+      <div class="container hero__content">
+        <div class="hero__text animate">
+          <h1 class="hero__title">Путешествуйте с комфортом и уверенностью</h1>
+          <p class="hero__subtitle">Надёжные рейсы по выгодным ценам</p>
+        </div>
+        <form class="search-form animate animate--delay-1" action="schedule.html" method="get">
+          <div class="search-form__grid">
+            <div class="search-form__field">
+              <label for="hero-from">Откуда</label>
+              <select name="from" id="hero-from" data-cities required>
+                <option value="">Выберите город</option>
+              </select>
+            </div>
+            <div class="search-form__field">
+              <label for="hero-to">Куда</label>
+              <select name="to" id="hero-to" data-cities required>
+                <option value="">Выберите город</option>
+              </select>
+            </div>
+            <div class="search-form__field">
+              <label for="hero-depart">Дата вылета</label>
+              <input type="date" name="depart" id="hero-depart" required>
+            </div>
+            <div class="search-form__field">
+              <label for="hero-return">Дата возвращения</label>
+              <input type="date" name="return" id="hero-return">
+            </div>
+            <div class="search-form__field">
+              <label for="hero-passengers">Пассажиры</label>
+              <select name="passengers" id="hero-passengers">
+                <option value="1">1 пассажир</option>
+                <option value="2">2 пассажира</option>
+                <option value="3">3 пассажира</option>
+                <option value="4">4 пассажира</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn--gold">Найти билеты</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="about-snippet animate">
+          <div class="about-snippet__text">
+            <h2 class="section__title" style="text-align:left;margin-bottom:16px">О компании</h2>
+            <p>АэроNova — современная авиакомпания, которая делает перелёты доступными для каждого. Мы соединяем города и людей, обеспечивая безопасность, комфорт и пунктуальность на каждом рейсе. Наша миссия — открывать мир путешествий для бизнес-пассажиров, семей и всех, кто ценит качественный сервис.</p>
+          </div>
+          <div class="about-snippet__stat">
+            <div class="about-snippet__stat-number">50+</div>
+            <div class="about-snippet__stat-label">городов<br>в нашей сети</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header animate">
+          <h2 class="section__title">Наши преимущества</h2>
+          <p class="section__subtitle">Почему миллионы пассажиров выбирают АэроNova</p>
+        </div>
+        <div class="features">
+          <div class="feature-card animate animate--delay-1">
+            <div class="feature-card__icon">💰</div>
+            <h3 class="feature-card__title">Выгодные тарифы</h3>
+            <p class="feature-card__text">Гибкая система цен и регулярные акции для экономии на перелётах</p>
+          </div>
+          <div class="feature-card animate animate--delay-2">
+            <div class="feature-card__icon">🛫</div>
+            <h3 class="feature-card__title">Современный авиапарк</h3>
+            <p class="feature-card__text">Новейшие самолёты Boeing и Airbus с повышенным комфортом</p>
+          </div>
+          <div class="feature-card animate animate--delay-2">
+            <div class="feature-card__icon">🤝</div>
+            <h3 class="feature-card__title">Забота о пассажирах</h3>
+            <p class="feature-card__text">Индивидуальный подход и круглосуточная поддержка на всех этапах</p>
+          </div>
+          <div class="feature-card animate animate--delay-3">
+            <div class="feature-card__icon">⭐</div>
+            <h3 class="feature-card__title">Программа лояльности</h3>
+            <p class="feature-card__text">Накапливайте мили и обменивайте их на билеты и апгрейды</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__header animate">
+          <h2 class="section__title">Акции и спецпредложения</h2>
+          <p class="section__subtitle">Успейте забронировать по лучшей цене</p>
+        </div>
+        <div class="carousel animate">
+          <div class="carousel__track">
+            <div class="carousel__slide">
+              <div class="promo-card">
+                <div class="promo-card__image" style="background-image:url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80')"></div>
+                <div class="promo-card__body">
+                  <span class="promo-card__badge">−30%</span>
+                  <h3 class="promo-card__title">Дубай от 19 990 ₽</h3>
+                  <p class="promo-card__text">Специальная цена на прямые рейсы до конца месяца</p>
+                </div>
+              </div>
+            </div>
+            <div class="carousel__slide">
+              <div class="promo-card">
+                <div class="promo-card__image" style="background-image:url('https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=600&q=80')"></div>
+                <div class="promo-card__body">
+                  <span class="promo-card__badge">Семейный</span>
+                  <h3 class="promo-card__title">Сочи для всей семьи</h3>
+                  <p class="promo-card__text">Детский билет бесплатно при покупке двух взрослых</p>
+                </div>
+              </div>
+            </div>
+            <div class="carousel__slide">
+              <div class="promo-card">
+                <div class="promo-card__image" style="background-image:url('https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=600&q=80')"></div>
+                <div class="promo-card__body">
+                  <span class="promo-card__badge">Бизнес</span>
+                  <h3 class="promo-card__title">Апгрейд до Business</h3>
+                  <p class="promo-card__text">Повышение класса за 5 000 ₽ на рейсах по России</p>
+                </div>
+              </div>
+            </div>
+            <div class="carousel__slide">
+              <div class="promo-card">
+                <div class="promo-card__image" style="background-image:url('https://images.unsplash.com/photo-1551884831-bbf3cdc6469e?w=600&q=80')"></div>
+                <div class="promo-card__body">
+                  <span class="promo-card__badge">−20%</span>
+                  <h3 class="promo-card__title">Раннее бронирование</h3>
+                  <p class="promo-card__text">Скидка при покупке билета за 60 дней до вылета</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="carousel__nav">
+            <button class="carousel__btn carousel__btn--prev" aria-label="Назад">‹</button>
+            <button class="carousel__btn carousel__btn--next" aria-label="Вперёд">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="logo"><span class="logo__icon">✈</span> АэроNova</div>
+          <p class="footer__desc">Надёжные перелёты по России и миру. Комфорт, безопасность и доступные цены — наш приоритет.</p>
+        </div>
+        <div>
+          <h4 class="footer__title">Навигация</h4>
+          <ul class="footer__links">
+            <li><a href="schedule.html">Расписание и билеты</a></li>
+            <li><a href="destinations.html">Направления</a></li>
+            <li><a href="about.html">О компании</a></li>
+            <li><a href="services.html">Услуги</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Пассажирам</h4>
+          <ul class="footer__links">
+            <li><a href="services.html#baggage">Багаж</a></li>
+            <li><a href="services.html#loyalty">Программа лояльности</a></li>
+            <li><a href="schedule.html#faq">FAQ</a></li>
+            <li><a href="contacts.html">Поддержка</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Контакты</h4>
+          <ul class="footer__links">
+            <li><a href="tel:+78005553535">8 800 555-35-35</a></li>
+            <li><a href="mailto:info@aeronova.ru">info@aeronova.ru</a></li>
+            <li>Москва, ул. Авиационная, 1</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 АэроNova. Все права защищены.</span>
+        <div class="footer__social">
+          <a href="#" aria-label="VK">VK</a>
+          <a href="#" aria-label="Telegram">TG</a>
+          <a href="#" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/booking.js"></script>
+  <script src="js/main.js"></script>
+  <script>
+    const today = new Date().toISOString().split('T')[0];
+    document.getElementById('hero-depart').min = today;
+    document.getElementById('hero-return').min = today;
+  </script>
+</body>
+</html>

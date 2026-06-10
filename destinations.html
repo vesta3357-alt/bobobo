@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Направления полётов АэроNova — интерактивная карта, популярные города, путеводитель и подписка на акции.">
+  <title>Направления — АэроNova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": "Направления АэроNova",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Москва"},
+      {"@type": "ListItem", "position": 2, "name": "Санкт-Петербург"},
+      {"@type": "ListItem", "position": 3, "name": "Сочи"},
+      {"@type": "ListItem", "position": 4, "name": "Дубай"}
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="index.html" class="logo"><span class="logo__icon">✈</span> АэроNova</a>
+      <button class="nav__toggle" aria-label="Меню"><span></span><span></span><span></span></button>
+      <nav class="nav">
+        <a href="index.html" class="nav__link">Главная</a>
+        <a href="schedule.html" class="nav__link">Расписание</a>
+        <a href="destinations.html" class="nav__link">Направления</a>
+        <a href="about.html" class="nav__link">О компании</a>
+        <a href="services.html" class="nav__link">Услуги</a>
+        <a href="contacts.html" class="nav__link">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 class="page-hero__title animate">Направления</h1>
+        <p class="page-hero__subtitle animate animate--delay-1">Откройте для себя мир с АэроNova — более 50 городов</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header animate">
+          <h2 class="section__title">Карта полётов</h2>
+          <p class="section__subtitle">Нажмите на город, чтобы посмотреть расписание рейсов</p>
+        </div>
+        <div class="map-container animate">
+          <svg class="map-svg" viewBox="0 0 900 450" xmlns="http://www.w3.org/2000/svg">
+            <rect width="900" height="450" fill="#EEF2F7" rx="8"/>
+            <text x="450" y="30" text-anchor="middle" fill="#64748B" font-size="14">Сеть маршрутов АэроNova</text>
+            <!-- Routes -->
+            <line class="map-route" x1="420" y1="180" x2="380" y2="160"/>
+            <line class="map-route" x1="420" y1="180" x2="500" y2="220"/>
+            <line class="map-route" x1="420" y1="180" x2="550" y2="170"/>
+            <line class="map-route" x1="420" y1="180" x2="600" y2="250"/>
+            <line class="map-route" x1="420" y1="180" x2="700" y2="280"/>
+            <line class="map-route" x1="420" y1="180" x2="750" y2="200"/>
+            <!-- Cities -->
+            <g class="map-city" data-city="Москва">
+              <circle cx="420" cy="180" r="10"/>
+              <text x="420" y="205" text-anchor="middle" fill="#0D2B5E" font-size="12" font-weight="600">Москва</text>
+            </g>
+            <g class="map-city" data-city="Санкт-Петербург">
+              <circle cx="380" cy="160" r="8"/>
+              <text x="380" y="145" text-anchor="middle" fill="#0D2B5E" font-size="11">СПб</text>
+            </g>
+            <g class="map-city" data-city="Казань">
+              <circle cx="500" cy="220" r="8"/>
+              <text x="500" y="240" text-anchor="middle" fill="#0D2B5E" font-size="11">Казань</text>
+            </g>
+            <g class="map-city" data-city="Сочи">
+              <circle cx="550" cy="170" r="8"/>
+              <text x="550" y="155" text-anchor="middle" fill="#0D2B5E" font-size="11">Сочи</text>
+            </g>
+            <g class="map-city" data-city="Екатеринбург">
+              <circle cx="600" cy="250" r="8"/>
+              <text x="600" y="270" text-anchor="middle" fill="#0D2B5E" font-size="11">Екатеринбург</text>
+            </g>
+            <g class="map-city" data-city="Новосибирск">
+              <circle cx="700" cy="280" r="8"/>
+              <text x="700" y="300" text-anchor="middle" fill="#0D2B5E" font-size="11">Новосибирск</text>
+            </g>
+            <g class="map-city" data-city="Дубай">
+              <circle cx="750" cy="200" r="8"/>
+              <text x="750" y="185" text-anchor="middle" fill="#0D2B5E" font-size="11">Дубай</text>
+            </g>
+            <g class="map-city" data-city="Стамбул">
+              <circle cx="480" cy="195" r="7"/>
+              <text x="480" y="185" text-anchor="middle" fill="#0D2B5E" font-size="10">Стамбул</text>
+            </g>
+            <g class="map-city" data-city="Алматы">
+              <circle cx="680" cy="220" r="7"/>
+              <text x="680" y="210" text-anchor="middle" fill="#0D2B5E" font-size="10">Алматы</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__header animate">
+          <h2 class="section__title">Популярные направления</h2>
+          <p class="section__subtitle">Самые востребованные маршруты нашей авиакомпании</p>
+        </div>
+        <div class="destinations-grid">
+          <a href="schedule.html?to=Сочи" class="dest-card animate">
+            <div class="dest-card__image" style="background-image:url('https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=500&q=80')"></div>
+            <div class="dest-card__overlay">
+              <div class="dest-card__name">Сочи</div>
+              <div class="dest-card__country">Россия</div>
+              <span class="btn btn--sm btn--gold">Найти билет</span>
+            </div>
+          </a>
+          <a href="schedule.html?to=Санкт-Петербург" class="dest-card animate animate--delay-1">
+            <div class="dest-card__image" style="background-image:url('https://images.unsplash.com/photo-1556610961-2fecc5927173?w=500&q=80')"></div>
+            <div class="dest-card__overlay">
+              <div class="dest-card__name">Санкт-Петербург</div>
+              <div class="dest-card__country">Россия</div>
+              <span class="btn btn--sm btn--gold">Найти билет</span>
+            </div>
+          </a>
+          <a href="schedule.html?to=Дубай" class="dest-card animate animate--delay-1">
+            <div class="dest-card__image" style="background-image:url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=500&q=80')"></div>
+            <div class="dest-card__overlay">
+              <div class="dest-card__name">Дубай</div>
+              <div class="dest-card__country">ОАЭ</div>
+              <span class="btn btn--sm btn--gold">Найти билет</span>
+            </div>
+          </a>
+          <a href="schedule.html?to=Казань" class="dest-card animate animate--delay-2">
+            <div class="dest-card__image" style="background-image:url('https://images.unsplash.com/photo-1551884831-bbf3cdc6469e?w=500&q=80')"></div>
+            <div class="dest-card__overlay">
+              <div class="dest-card__name">Казань</div>
+              <div class="dest-card__country">Россия</div>
+              <span class="btn btn--sm btn--gold">Найти билет</span>
+            </div>
+          </a>
+          <a href="schedule.html?to=Стамбул" class="dest-card animate animate--delay-2">
+            <div class="dest-card__image" style="background-image:url('https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=500&q=80')"></div>
+            <div class="dest-card__overlay">
+              <div class="dest-card__name">Стамбул</div>
+              <div class="dest-card__country">Турция</div>
+              <span class="btn btn--sm btn--gold">Найти билет</span>
+            </div>
+          </a>
+          <a href="schedule.html?to=Екатеринбург" class="dest-card animate animate--delay-3">
+            <div class="dest-card__image" style="background-image:url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=500&q=80')"></div>
+            <div class="dest-card__overlay">
+              <div class="dest-card__name">Екатеринбург</div>
+              <div class="dest-card__country">Россия</div>
+              <span class="btn btn--sm btn--gold">Найти билет</span>
+            </div>
+          </a>
+          <a href="schedule.html?to=Новосибирск" class="dest-card animate animate--delay-3">
+            <div class="dest-card__image" style="background-image:url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=500&q=80')"></div>
+            <div class="dest-card__overlay">
+              <div class="dest-card__name">Новосибирск</div>
+              <div class="dest-card__country">Россия</div>
+              <span class="btn btn--sm btn--gold">Найти билет</span>
+            </div>
+          </a>
+          <a href="schedule.html?to=Алматы" class="dest-card animate animate--delay-3">
+            <div class="dest-card__image" style="background-image:url('https://images.unsplash.com/photo-1565008448996-0d6a511f28fe?w=500&q=80')"></div>
+            <div class="dest-card__overlay">
+              <div class="dest-card__name">Алматы</div>
+              <div class="dest-card__country">Казахстан</div>
+              <span class="btn btn--sm btn--gold">Найти билет</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section__header animate">
+          <h2 class="section__title">Гид по городам</h2>
+          <p class="section__subtitle">Советы и рекомендации для путешественников</p>
+        </div>
+        <div class="guides-grid">
+          <article class="guide-card animate">
+            <div class="guide-card__image" style="background-image:url('https://images.unsplash.com/photo-1556610961-2fecc5927173?w=600&q=80')"></div>
+            <div class="guide-card__body">
+              <span class="guide-card__tag">Санкт-Петербург</span>
+              <h3 class="guide-card__title">5 must-see мест Петербурга</h3>
+              <p class="guide-card__text">Эрмитаж, Петропавловская крепость, Исаакиевский собор, Невский проспект и белые ночи — не пропустите главные символы города.</p>
+            </div>
+          </article>
+          <article class="guide-card animate animate--delay-1">
+            <div class="guide-card__image" style="background-image:url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80')"></div>
+            <div class="guide-card__body">
+              <span class="guide-card__tag">Дубай</span>
+              <h3 class="guide-card__title">Дубай за 3 дня</h3>
+              <p class="guide-card__text">Burj Khalifa, Dubai Mall, сафари в пустыне и пляжи JBR — идеальный маршрут для первого визита в город будущего.</p>
+            </div>
+          </article>
+          <article class="guide-card animate animate--delay-2">
+            <div class="guide-card__image" style="background-image:url('https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=600&q=80')"></div>
+            <div class="guide-card__body">
+              <span class="guide-card__tag">Сочи</span>
+              <h3 class="guide-card__title">Семейный отдых в Сочи</h3>
+              <p class="guide-card__text">Олимпийский парк, Krasnaya Polyana, дендрарий и морские прогулки — лучшие места для отдыха с детьми.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt">
+      <div class="container">
+        <div class="subscribe-box animate">
+          <h2 class="section__title" style="color:white">Подписка на спецпредложения</h2>
+          <p style="opacity:0.85;margin-top:8px">Получайте лучшие цены на интересующие направления</p>
+          <form id="subscribe-form" class="subscribe-box__form">
+            <input type="email" placeholder="Ваш email" required>
+            <select required>
+              <option value="">Выберите город</option>
+              <option>Сочи</option>
+              <option>Дубай</option>
+              <option>Стамбул</option>
+              <option>Санкт-Петербург</option>
+              <option>Казань</option>
+              <option>Алматы</option>
+            </select>
+            <button type="submit" class="btn btn--gold">Подписаться</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="logo"><span class="logo__icon">✈</span> АэроNova</div>
+          <p class="footer__desc">Надёжные перелёты по России и миру.</p>
+        </div>
+        <div>
+          <h4 class="footer__title">Навигация</h4>
+          <ul class="footer__links">
+            <li><a href="schedule.html">Расписание</a></li>
+            <li><a href="destinations.html">Направления</a></li>
+            <li><a href="about.html">О компании</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Пассажирам</h4>
+          <ul class="footer__links">
+            <li><a href="services.html">Услуги</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__title">Контакты</h4>
+          <ul class="footer__links">
+            <li><a href="tel:+78005553535">8 800 555-35-35</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 АэроNova. Все права защищены.</span>
+        <div class="footer__social"><a href="#">VK</a><a href="#">TG</a><a href="#">YT</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
